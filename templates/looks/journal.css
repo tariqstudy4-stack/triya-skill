@@ -1,0 +1,13 @@
+:root{--font:Georgia,"Times New Roman",serif}
+header{max-width:860px;margin:0 auto;padding:44px 32px 20px;text-align:center;border-bottom:1px solid #1d2323}
+header .logo{margin:0 auto}
+header>div:last-child{margin-top:28px}
+.kind{font-style:italic}
+main{counter-reset:s}
+section h2::before{counter-increment:s;content:counter(s) ". "}
+h1{font-size:30px;font-weight:600}
+h2{font-size:18px;color:#1d2323}
+thead th{border-top:1.5px solid #1d2323;border-bottom:1px solid #1d2323}
+tbody tr:last-child td{border-bottom:1.5px solid #1d2323}
+.hero{font-size:36px}
+@media print{header{max-width:none;padding:0 0 16px}}

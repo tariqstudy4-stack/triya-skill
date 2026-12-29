@@ -1,0 +1,285 @@
+{
+  "title": "Our emissions in 2025",
+  "kind": "company",
+  "example": true,
+  "language": "en",
+  "prepared_by": "Example team",
+  "company": "Northwater",
+  "date": "2026-12-29",
+  "year": 2025,
+  "goal": {
+    "reason": "Find where to cut first, and answer customer questions",
+    "audience": "Management and customers",
+    "public": true
+  },
+  "boundary": "One plant and one office, operational control",
+  "warming_values": "GWP100, IPCC AR6",
+  "guess": {
+    "value": 400000,
+    "by": "Example team"
+  },
+  "brand": {
+    "name": "Northwater",
+    "logo": "logo.svg",
+    "color": "#0b5c7a"
+  },
+  "scope2_method": "location",
+  "evidence": [
+    {
+      "id": "E1",
+      "title": "National conversion factors",
+      "publisher": "Example source, made up",
+      "year": 2025,
+      "document": "Not a real document",
+      "finding": "Fuel, electricity, transport",
+      "round": 1,
+      "stance": "data",
+      "opened": true
+    },
+    {
+      "id": "E2",
+      "title": "Supplier statement, electricity",
+      "publisher": "Example source, made up",
+      "year": 2025,
+      "document": "Not a real document",
+      "finding": "Contract mix",
+      "round": 1,
+      "stance": "data",
+      "opened": true
+    },
+    {
+      "id": "E3",
+      "title": "Steel producers' declarations",
+      "publisher": "Example source, made up",
+      "year": 2025,
+      "document": "Not a real document",
+      "finding": "Factors for four similar steels",
+      "round": 1,
+      "stance": "data",
+      "opened": true
+    },
+    {
+      "id": "E4",
+      "title": "Search for missing categories",
+      "publisher": "Example source, made up",
+      "year": 2025,
+      "document": "Not a real document",
+      "finding": "Commuting is often larger than office energy",
+      "round": 2,
+      "stance": "challenges",
+      "opened": true
+    }
+  ],
+  "decisions": [
+    {
+      "id": "company_boundary",
+      "question": "Which sites count?",
+      "options": [
+        "Control",
+        "Ownership share"
+      ],
+      "choice": "Operational control",
+      "why": "We run both sites",
+      "against": "Leaves out the joint venture",
+      "flip": "yes",
+      "decided_by": "person"
+    },
+    {
+      "id": "scope2",
+      "question": "Contract or grid?",
+      "options": [
+        "Grid in the total",
+        "Contract in the total"
+      ],
+      "choice": "Grid in the total, contract shown beside it",
+      "why": "Same basis each year",
+      "against": "Hides the benefit of the contract",
+      "flip": "yes",
+      "decided_by": "person"
+    },
+    {
+      "id": "scope3",
+      "question": "Which value chain categories matter?",
+      "options": [
+        "All 15",
+        "The largest"
+      ],
+      "choice": "The largest, others explained",
+      "why": "Three cover most of the spend",
+      "against": "Spend is a poor guide to emissions",
+      "flip": "yes",
+      "decided_by": "person"
+    },
+    {
+      "id": "base_year",
+      "question": "Compared with which year?",
+      "options": [
+        "2022",
+        "2025"
+      ],
+      "choice": "2025",
+      "why": "First year with full meter data",
+      "against": "No trend yet",
+      "flip": "yes",
+      "decided_by": "person"
+    },
+    {
+      "id": "data_gaps",
+      "question": "What if data is missing?",
+      "options": [
+        "Leave out",
+        "Similar products"
+      ],
+      "choice": "Similar products",
+      "why": "Shows the real spread",
+      "against": "Wide range",
+      "flip": "yes",
+      "decided_by": "person"
+    },
+    {
+      "id": "use_of_result",
+      "question": "What will you do with it?",
+      "options": [
+        "Set a target",
+        "Advertise"
+      ],
+      "choice": "Set a target",
+      "why": "Board asked for one",
+      "against": "Customers will read it too",
+      "flip": "yes",
+      "decided_by": "person"
+    }
+  ],
+  "activities": [
+    {
+      "name": "Gas boiler",
+      "amount": 420000,
+      "unit": "kWh",
+      "factor": 0.18,
+      "per": "kWh",
+      "source": "E1",
+      "scope": 1,
+      "category": "Heating",
+      "range": [
+        0.178,
+        0.186
+      ],
+      "primary": true
+    },
+    {
+      "name": "Delivery vans",
+      "amount": 31000,
+      "unit": "l",
+      "factor": 2.6,
+      "per": "l",
+      "source": "E1",
+      "scope": 1,
+      "category": "Vehicles",
+      "range": [
+        2.5,
+        2.7
+      ],
+      "primary": true
+    },
+    {
+      "name": "Grid electricity",
+      "amount": 610,
+      "unit": "MWh",
+      "factor": 0.3,
+      "per": "kWh",
+      "source": "E1",
+      "scope": 2,
+      "method": "location",
+      "category": "Electricity",
+      "range": [
+        0.27,
+        0.34
+      ],
+      "primary": true
+    },
+    {
+      "name": "Contract electricity",
+      "amount": 610,
+      "unit": "MWh",
+      "factor": 0.05,
+      "per": "kWh",
+      "source": "E2",
+      "scope": 2,
+      "method": "market",
+      "category": "Electricity",
+      "range": [
+        0.03,
+        0.09
+      ],
+      "primary": true
+    },
+    {
+      "name": "Steel sheet",
+      "amount": 180,
+      "unit": "t",
+      "factor": null,
+      "per": "kg",
+      "source": "E3",
+      "scope": 3,
+      "category": "1 Purchased goods and services",
+      "similar": [
+        1.7,
+        2.1,
+        2.3,
+        2.9
+      ]
+    },
+    {
+      "name": "Inbound freight",
+      "amount": 210000,
+      "unit": "tkm",
+      "factor": 0.1,
+      "per": "tkm",
+      "source": "E1",
+      "scope": 3,
+      "category": "4 Upstream transport",
+      "range": [
+        0.07,
+        0.16
+      ]
+    },
+    {
+      "name": "Staff commuting",
+      "amount": 390000,
+      "unit": "km",
+      "factor": 0.15,
+      "per": "km",
+      "source": "E1",
+      "scope": 3,
+      "category": "7 Employee commuting",
+      "range": [
+        0.11,
+        0.18
+      ]
+    }
+  ],
+  "left_out": [
+    {
+      "category": "11 Use of sold products",
+      "why": "No data yet; planned for next year"
+    },
+    {
+      "category": "14 Franchises",
+      "why": "The company has none"
+    }
+  ],
+  "what_if": [
+    {
+      "name": "Contract electricity in the total",
+      "decision": "scope2",
+      "set": [
+        {
+          "path": [
+            "scope2_method"
+          ],
+          "to": "market"
+        }
+      ]
+    }
+  ]
+}

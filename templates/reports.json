@@ -1,0 +1,32 @@
+{
+  "lca": {
+    "title": "Life cycle assessment", "kind": "product",
+    "use": "The full study, for experts and reviewers. Follows the ISO 14040/14044 outline.",
+    "sections": ["summary", "goal", "decisions", "inventory", "stages", "others", "uncertainty", "what_if", "comparison", "trust", "limits", "claims", "changes", "evidence"]
+  },
+  "footprint": {
+    "title": "Product carbon footprint", "kind": "product",
+    "use": "Climate only, for customers and buyers. Follows the ISO 14067 outline.",
+    "sections": ["summary", "goal", "stages", "uncertainty", "trust", "decisions", "what_if", "limits", "claims", "changes", "evidence"]
+  },
+  "comparison": {
+    "title": "Product comparison", "kind": "product",
+    "use": "Two or more options that do the same job, and whether one really is better.",
+    "sections": ["comparison", "goal", "what_if", "decisions", "stages", "uncertainty", "trust", "limits", "claims", "changes", "evidence"]
+  },
+  "epd-draft": {
+    "title": "Environmental product declaration, draft", "kind": "product",
+    "use": "A data draft by EN 15804 module, to hand to a verifier. Not an EPD.",
+    "sections": ["epd_notice", "goal", "modules", "others", "inventory", "uncertainty", "decisions", "limits", "changes", "evidence"]
+  },
+  "company": {
+    "title": "Greenhouse gas inventory", "kind": "company",
+    "use": "A company's yearly emissions by Scope 1, 2 and 3. Follows the GHG Protocol outline.",
+    "sections": ["summary", "goal", "scopes", "categories", "left_out", "uncertainty", "trust", "decisions", "what_if", "limits", "claims", "changes", "evidence"]
+  },
+  "summary": {
+    "title": "Sustainability summary", "kind": "any",
+    "use": "Two pages for managers and other non-experts.",
+    "sections": ["summary", "stages", "comparison", "next", "claims", "limits"]
+  }
+}

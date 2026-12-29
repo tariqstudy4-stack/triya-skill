@@ -1,0 +1,4 @@
+__pycache__/
+*.results.json
+*.inventory.csv
+examples/*.html

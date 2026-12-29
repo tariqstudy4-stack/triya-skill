@@ -1,0 +1,4 @@
+header{max-width:860px;margin:0 auto;padding:48px 32px 26px;border-bottom:3px solid var(--brand)}
+header>div:last-child{margin-top:44px}
+.kind{color:var(--brand-text);font-weight:600}
+@media print{header{max-width:none;padding:0 0 20px}}

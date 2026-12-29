@@ -1,0 +1,490 @@
+{
+  "title": "Reusable or single-use bottles",
+  "kind": "product",
+  "example": true,
+  "language": "en",
+  "prepared_by": "Example team",
+  "company": "Northwater",
+  "date": "2026-12-29",
+  "goal": {
+    "reason": "Choose which bottle to offer at our events",
+    "audience": "Management",
+    "public": false
+  },
+  "functional_unit": "1,000 servings of 0.5 l water at events",
+  "boundary": "Raw materials to disposal, washing included; the water itself left out",
+  "warming_values": "GWP100, IPCC AR6",
+  "guess": {
+    "value": 20,
+    "by": "Example team"
+  },
+  "brand": {
+    "name": "Northwater",
+    "logo": "logo.svg",
+    "color": "#0b5c7a"
+  },
+  "evidence": [
+    {
+      "id": "E1",
+      "title": "Aluminium supplier sheet",
+      "publisher": "Example source, made up",
+      "year": 2025,
+      "document": "Not a real document",
+      "finding": "Cradle-to-gate factors for six suppliers",
+      "round": 1,
+      "stance": "data",
+      "opened": true
+    },
+    {
+      "id": "E2",
+      "title": "National conversion factors",
+      "publisher": "Example source, made up",
+      "year": 2025,
+      "document": "Not a real document",
+      "finding": "Electricity, transport and waste",
+      "round": 1,
+      "stance": "data",
+      "opened": true
+    },
+    {
+      "id": "E3",
+      "title": "Plastics data set",
+      "publisher": "Example source, made up",
+      "year": 2025,
+      "document": "Not a real document",
+      "finding": "PET bottle grade, cradle to gate",
+      "round": 1,
+      "stance": "data",
+      "opened": true
+    },
+    {
+      "id": "E4",
+      "title": "Meter readings of the washing line",
+      "publisher": "Example source, made up",
+      "year": 2025,
+      "document": "Not a real document",
+      "finding": "Electricity per wash",
+      "round": 1,
+      "stance": "data",
+      "opened": true
+    },
+    {
+      "id": "E5",
+      "title": "Study of reuse at festivals",
+      "publisher": "Example source, made up",
+      "year": 2025,
+      "document": "Not a real document",
+      "finding": "Bottles were reused 40 times on average, not 100",
+      "round": 2,
+      "stance": "challenges",
+      "opened": true
+    },
+    {
+      "id": "E6",
+      "title": "Search for a higher PET factor",
+      "publisher": "Example source, made up",
+      "year": 2025,
+      "document": "Not a real document",
+      "finding": "Found values up to 3.4 kg per kg",
+      "round": 2,
+      "stance": "challenges",
+      "opened": true
+    }
+  ],
+  "decisions": [
+    {
+      "id": "functional_unit",
+      "question": "What does the bottle do, and how much?",
+      "options": [
+        "One bottle",
+        "1,000 servings"
+      ],
+      "choice": "1,000 servings",
+      "why": "Both options then do the same job",
+      "against": "Hides how long each bottle lasts",
+      "flip": "yes",
+      "decided_by": "person"
+    },
+    {
+      "id": "boundary",
+      "question": "Which life stages count?",
+      "options": [
+        "To the factory gate",
+        "To disposal"
+      ],
+      "choice": "To disposal",
+      "why": "Washing and waste differ between the options",
+      "against": "Needs more assumptions",
+      "flip": "yes",
+      "decided_by": "person"
+    },
+    {
+      "id": "allocation",
+      "question": "How are shared burdens split?",
+      "options": [
+        "By mass",
+        "By price"
+      ],
+      "choice": "By mass",
+      "why": "Only offcuts are shared",
+      "against": "Offcuts are worth less than sheet",
+      "flip": "yes",
+      "decided_by": "suggested"
+    },
+    {
+      "id": "end_of_life",
+      "question": "What happens after use?",
+      "options": [
+        "All recycled",
+        "Real recycling rate"
+      ],
+      "choice": "Real recycling rate",
+      "why": "Not every bottle comes back",
+      "against": "Rates vary by city",
+      "flip": "yes",
+      "decided_by": "person"
+    },
+    {
+      "id": "electricity",
+      "question": "Which electricity?",
+      "options": [
+        "Grid mix",
+        "Our green contract"
+      ],
+      "choice": "Grid mix",
+      "why": "The contract does not cover event sites",
+      "against": "Ignores what we pay for",
+      "flip": "yes",
+      "decided_by": "person"
+    },
+    {
+      "id": "data_gaps",
+      "question": "What if data is missing?",
+      "options": [
+        "Leave out",
+        "Similar products"
+      ],
+      "choice": "Similar products",
+      "why": "Shows the real spread",
+      "against": "The range gets wide",
+      "flip": "yes",
+      "decided_by": "person"
+    },
+    {
+      "id": "use_of_result",
+      "question": "What will you do with it?",
+      "options": [
+        "Internal choice",
+        "Advertising"
+      ],
+      "choice": "Internal choice",
+      "why": "We buy next month",
+      "against": "Marketing may still quote it",
+      "flip": "yes",
+      "decided_by": "person"
+    },
+    {
+      "id": "same_function",
+      "question": "Do both do the same job equally well?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "choice": "Yes, if a bottle is used 50 times",
+      "why": "Our return rate supports about 50 uses",
+      "against": "Festival data shows 40",
+      "flip": "no",
+      "decided_by": "person"
+    }
+  ],
+  "processes": [
+    {
+      "id": "alu",
+      "name": "Aluminium bottle",
+      "stage": "A3 Manufacturing",
+      "makes": {
+        "name": "Bottle",
+        "amount": 1,
+        "unit": "unit"
+      },
+      "uses": [
+        {
+          "name": "Aluminium sheet",
+          "amount": 120,
+          "unit": "g",
+          "factor": 9,
+          "per": "kg",
+          "source": "E1",
+          "similar": [
+            6.1,
+            7.4,
+            8.8,
+            9.2,
+            11.5,
+            14.0
+          ],
+          "also": {
+            "Acidification (mol H+ eq)": 0.05
+          }
+        },
+        {
+          "name": "Forming electricity",
+          "amount": 0.9,
+          "unit": "kWh",
+          "factor": 0.3,
+          "per": "kWh",
+          "source": "E2",
+          "range": [
+            0.24,
+            0.38
+          ],
+          "also": {
+            "Acidification (mol H+ eq)": 0.001
+          }
+        }
+      ]
+    },
+    {
+      "id": "wash",
+      "name": "Washing",
+      "stage": "B2 Use",
+      "makes": {
+        "name": "Wash",
+        "amount": 1,
+        "unit": "unit"
+      },
+      "uses": [
+        {
+          "name": "Washing electricity",
+          "amount": 0.012,
+          "unit": "kWh",
+          "factor": 0.3,
+          "per": "kWh",
+          "source": "E2",
+          "range": [
+            0.24,
+            0.38
+          ],
+          "amount_range": [
+            0.009,
+            0.018
+          ],
+          "primary": true,
+          "also": {
+            "Acidification (mol H+ eq)": 0.001
+          }
+        },
+        {
+          "name": "Detergent",
+          "amount": 0.4,
+          "unit": "g",
+          "factor": null,
+          "per": "kg",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "reuse",
+      "name": "Return transport",
+      "stage": "B2 Use",
+      "makes": {
+        "name": "1,000 servings",
+        "amount": 1,
+        "unit": "unit"
+      },
+      "uses": [
+        {
+          "name": "Bottle",
+          "amount": 20,
+          "unit": "unit",
+          "from": "alu"
+        },
+        {
+          "name": "Wash",
+          "amount": 1000,
+          "unit": "unit",
+          "from": "wash"
+        },
+        {
+          "name": "Van",
+          "amount": 24,
+          "unit": "tkm",
+          "factor": 0.25,
+          "per": "tkm",
+          "source": "E2",
+          "range": [
+            0.15,
+            0.4
+          ],
+          "also": {
+            "Acidification (mol H+ eq)": 0.0009
+          }
+        },
+        {
+          "name": "Recycled aluminium",
+          "amount": -1.6,
+          "unit": "kg",
+          "factor": 6,
+          "per": "kg",
+          "source": "E1",
+          "range": [
+            4.5,
+            8
+          ],
+          "also": {
+            "Acidification (mol H+ eq)": 0.03
+          }
+        }
+      ]
+    },
+    {
+      "id": "pet",
+      "name": "PET bottle",
+      "stage": "A3 Manufacturing",
+      "makes": {
+        "name": "Bottle",
+        "amount": 1,
+        "unit": "unit"
+      },
+      "uses": [
+        {
+          "name": "PET",
+          "amount": 14,
+          "unit": "g",
+          "factor": 2.7,
+          "per": "kg",
+          "source": "E3",
+          "range": [
+            2.2,
+            3.4
+          ],
+          "also": {
+            "Acidification (mol H+ eq)": 0.008
+          }
+        },
+        {
+          "name": "Blowing electricity",
+          "amount": 0.02,
+          "unit": "kWh",
+          "factor": 0.3,
+          "per": "kWh",
+          "source": "E2",
+          "range": [
+            0.24,
+            0.38
+          ],
+          "also": {
+            "Acidification (mol H+ eq)": 0.001
+          }
+        },
+        {
+          "name": "Waste treatment",
+          "amount": 14,
+          "unit": "g",
+          "factor": 0.9,
+          "per": "kg",
+          "source": "E2",
+          "range": [
+            0.4,
+            1.9
+          ],
+          "also": {
+            "Acidification (mol H+ eq)": 0.0004
+          }
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Reusable aluminium bottle",
+      "process": "reuse",
+      "amount": 1
+    },
+    {
+      "name": "Single-use PET bottle",
+      "process": "pet",
+      "amount": 1000
+    }
+  ],
+  "what_if": [
+    {
+      "name": "Bottles are used 40 times, as in the festival study",
+      "decision": "same_function",
+      "set": [
+        {
+          "path": [
+            "processes",
+            "reuse",
+            "uses",
+            "Bottle",
+            "amount"
+          ],
+          "to": 25
+        }
+      ]
+    },
+    {
+      "name": "Bottles are used 8 times",
+      "decision": "same_function",
+      "set": [
+        {
+          "path": [
+            "processes",
+            "reuse",
+            "uses",
+            "Bottle",
+            "amount"
+          ],
+          "to": 125
+        }
+      ]
+    },
+    {
+      "name": "Green contract for washing",
+      "decision": "electricity",
+      "set": [
+        {
+          "path": [
+            "processes",
+            "wash",
+            "uses",
+            "Washing electricity",
+            "factor"
+          ],
+          "to": 0.03
+        },
+        {
+          "path": [
+            "processes",
+            "wash",
+            "uses",
+            "Washing electricity",
+            "range"
+          ],
+          "to": [
+            0.02,
+            0.05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "No credit for recycling",
+      "decision": "end_of_life",
+      "set": [
+        {
+          "path": [
+            "processes",
+            "reuse",
+            "uses",
+            "Recycled aluminium",
+            "amount"
+          ],
+          "to": 0
+        }
+      ]
+    }
+  ]
+}
