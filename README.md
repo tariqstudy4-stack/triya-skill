@@ -84,7 +84,7 @@ python scripts/triya.py report my-study.json --template lca --look clean --pdf
 The format is described in [study-format.md](references/study-format.md). To add a report, list its sections in
 [reports.json](templates/reports.json). For a new look, add a CSS file to `templates/looks`.
 
-Want a visual editor instead? See [Triya](https://github.com/tariqstudy4-stack/triya).
+Want a visual editor instead? See [Triya](https://triya.lumennleaf.com/about).
 
 ## Licence
 
